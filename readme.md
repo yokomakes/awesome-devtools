@@ -80,6 +80,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Jenkins](https://www.jenkins.io/) - Open-source automation server.
 * [Ansible](https://www.ansible.com/) - Configuration management and automation tool.
 * [DeployHQ](https://www.deployhq.com/) - Modern, web-based deployment platform.
+* [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted website uptime and expiry monitoring with response-time history and public status pages.
 
 ## APIs & Backends
 
