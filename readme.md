@@ -83,6 +83,8 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 
 ## APIs & Backends
 
+* [FairValid](https://fairvalid.com/help/api) - Email verification for supplied addresses and bulk lists, with REST API and hosted MCP access. Account required; 300 shared free credits monthly and paid top-ups.
+
 * [Firebase](https://firebase.google.com/) - Google’s BaaS for realtime apps.
 * [Supabase](https://supabase.com/) - Open-source Firebase alternative.
 * [Hasura](https://hasura.io/) - Instant GraphQL APIs on your data.
