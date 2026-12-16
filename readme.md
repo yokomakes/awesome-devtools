@@ -68,6 +68,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [exa](https://the.exa.website/) - Modern replacement for `ls` with icons and colors.
 * [bat](https://github.com/sharkdp/bat) - Cat clone with syntax highlighting.
 * [zx](https://github.com/google/zx) - Tool for writing shell scripts in JavaScript.
+* [Soloknuckle](https://github.com/z99wE/soloknuckle) - Zero-config local production-hygiene gate for AI coding agents and CI (secrets, risky-command guard, lint/typecheck/test gates, MCP server).
 
 ## DevOps & Infrastructure
 
