@@ -49,6 +49,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Claude Code](https://claude.ai/code) - Anthropic's official CLI for Claude.
 * [Cline](https://github.com/cline/cline) - AI-powered code assistant.
 * [OpenCode](https://opencode.ai/) - AI coding agent built for the terminal.
+* [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted context plane for coding agents combining shared team memory, a code index, cited docs, and run/PR history on ClickHouse or chDB embedded Keeper (`clickhouse-loom-lite` without Docker), flagging stale lessons when linked code changes.
 
 ## IDEs & Code Editors
 
