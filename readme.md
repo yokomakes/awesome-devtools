@@ -68,6 +68,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [exa](https://the.exa.website/) - Modern replacement for `ls` with icons and colors.
 * [bat](https://github.com/sharkdp/bat) - Cat clone with syntax highlighting.
 * [zx](https://github.com/google/zx) - Tool for writing shell scripts in JavaScript.
+* [BloodKit](https://github.com/z99wE/BloodKit) - CLI for packaging Blood WebAssembly libraries for Node.js and browsers, generating bindings and checking release artifacts.
 
 ## DevOps & Infrastructure
 
