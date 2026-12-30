@@ -80,6 +80,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Jenkins](https://www.jenkins.io/) - Open-source automation server.
 * [Ansible](https://www.ansible.com/) - Configuration management and automation tool.
 * [DeployHQ](https://www.deployhq.com/) - Modern, web-based deployment platform.
+* [Mothlight](https://github.com/k1yr5/mothlight) - Single-file, zero-dependency Node.js server inspector for live logs, listening ports, processes, resource usage, and read-only SQLite browsing.
 
 ## APIs & Backends
 
